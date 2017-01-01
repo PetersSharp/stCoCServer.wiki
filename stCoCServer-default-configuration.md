@@ -1,0 +1,1 @@
+Example stCoCServer default configuration exist in root directory [data/stCoCServer.ini](https://github.com/PetersSharp/stCoCServer/blob/master/stCoCServer/stCoCServer/data/stCoCServer-default.ini)
