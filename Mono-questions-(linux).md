@@ -1,3 +1,9 @@
+
+##MONO required:
+* libcurl
+* libsqlite
+* [libgdiplus](https://github.com/mono/libgdiplus/archive/master.tar.gz) the master branch from Github, or [mono-project](http://download.mono-project.com/sources/libgdiplus/)
+
 ### Alias configuration libgdiplus
 Edit /etc/mono/config and add next line in configuration section:
 
