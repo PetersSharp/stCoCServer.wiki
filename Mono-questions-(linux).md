@@ -1,3 +1,4 @@
+stCoCserver & stGeoUpdate is 32bit binary, Mono 3.0.0 or higher compatible
 
 ##MONO required:
 * libcurl
