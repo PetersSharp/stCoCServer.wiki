@@ -8,7 +8,7 @@ use manual edited images, put in path:
 ````
 
 from Mono source:
-> PNG images with 64bpp aren't supported by libgdiplus
+> PNG images with 48bpp, 64bpp aren't supported by libgdiplus
 
  
 [see Mono BugTrack](http://bugzilla.ximian.com/show_bug.cgi?id=80693)
